@@ -1,0 +1,228 @@
+:root {
+    --cream: #fbf7f1;
+    --bg: #f7f1e9;
+    --bg-2: #fcfaf6;
+    --accent: #b8906e;
+    --accent-dark: #8a6347;
+    --text: #4a3a2e;
+    --muted: #8c7b6e;
+    --shadow: 0 6px 18px rgba(0, 0, 0, .18);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-2);
+    color: var(--text);
+}
+
+a { text-decoration: none; }
+
+/*Profile */
+.profile-section {
+    background: var(--bg);
+    padding-bottom: 60px;
+}
+
+.profile-cover {
+    position: relative;
+    height: 320px;
+    background: #2b2f33 center / cover no-repeat;
+    border-radius: 0 0 18px 18px;
+    overflow: hidden;
+}
+
+.cover-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .08);
+}
+
+.profile-container {
+    width: 100%;
+    padding: 0 12px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 26px;
+}
+
+.profile-header > img {
+    width: 140px;
+    height: 140px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--cream);
+    box-shadow: var(--shadow);
+    background: #fff;
+    margin-top: -46px;          /* only the avatar overlaps the cover */
+    position: relative;
+    z-index: 2;
+}
+
+.profile-info {
+    flex: 1;
+    padding-top: 10px;
+}
+
+.profile-info h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 0 0 4px;
+    color: var(--accent-dark);
+}
+
+.meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+}
+
+.category,
+.location {
+    margin: 0;
+    padding: 0;
+    background: none;
+    color: var(--text);
+    font-size: 16px;
+}
+
+.category::before { content: "✎ "; color: var(--accent-dark); }
+.location::before { content: "⌖ "; color: var(--accent-dark); }
+.dot { color: var(--muted); }
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    height: 50px;
+    padding: 0 30px;
+    margin-top: 22px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background .2s;
+}
+.contact-btn:hover { background: var(--accent-dark); color: #fff; }
+
+.about { margin-top: 14px; max-width: 790px; }
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 26px;
+    color: var(--accent-dark);
+    margin-bottom: 8px;
+}
+
+.about p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text);
+    margin: 0;
+}
+
+/*  Products  */
+.products-section { padding: 80px 0 120px; }
+
+.breadcrumb-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    padding: 0 12px;
+}
+.breadcrumb-nav a { color: var(--accent); }
+.breadcrumb-nav .sep { color: var(--muted); }
+
+.section-head { text-align: center; margin: 36px 0 38px; }
+
+.eyebrow {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.section-head h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 38px;
+    color: var(--accent-dark);
+    margin-top: 10px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0 12px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .products-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .profile-cover { height: 220px; border-radius: 0; }
+
+    .profile-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+    .profile-info { padding-top: 0; }
+    .profile-info h1 { font-size: 28px; }
+    .meta { justify-content: center; flex-wrap: wrap; }
+    .contact-btn { margin-top: 6px; }
+
+    .about { text-align: center; }
+    .products-grid { gap: 12px; }
+}
+
+@media (max-width: 480px) {
+    .products-grid { grid-template-columns: 1fr; }
+}
+
+
+.scroll-top-btn {
+  display: none;
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem; 
+  z-index: 9998;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background-color: #B08968;
+  color: #FFFFFF;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0.4rem 1rem rgba(74, 59, 50, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+  background-color: #967254;
+  transform: translateY(-0.2rem);
+}
+
+@media (max-width: 48em) {
+  .scroll-top-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+    bottom: 1.25rem;
+    left: 1.25rem;
+  }
+}

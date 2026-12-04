@@ -1,0 +1,278 @@
+/* CONTACT HEADER  */
+.contact-header{
+    background-color: #EFE5D9;
+    padding: 2.9rem;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.contact-header .container{
+    max-width: 75rem;
+    margin: auto;
+}
+
+.contact-title{
+    font-family: "Playfair Display", serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #8B684F;
+    margin-bottom: 0.7rem;
+    line-height: 1.2;
+}
+
+.contact-subtitle{
+    font-size: 1rem;
+    color: #594638;
+    margin-bottom: .7rem;
+    font-weight: 400;
+}
+
+.contact-header-nav{
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.contact-header-nav a{
+    color: #B58D6E;
+    text-decoration: none;
+    transition: color .3 ease;
+}
+
+.contact-header-nav a:hover{
+    color:#705743;
+}
+
+.separator{
+    color: #594638;
+}
+
+.current{
+    color: #594638;
+}
+
+@media (max-width: 48em){
+    .contact-header{
+        padding: 2rem;
+    }
+
+    .contact-title{
+        font-size: 1.8rem;
+    }
+
+    .contact-subtitle{
+        font-size: .9rem;
+    }
+}
+
+
+
+/* CONTACT SECTION  */
+.contact-section {
+    background-color: #F7F2EA;
+    padding: 4.5rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact-card {
+    background-color: #FFFFFF;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow:  0 10px 30px rgba(139, 104, 79, 0.16);
+}
+
+.card-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: #B58D6E;
+    font-size: 1.65rem;
+    font-weight: 600;
+    margin-bottom: 1.7rem;
+}
+
+/* Left Card: Info List */
+.info-list {
+    display: flex;
+    flex-direction: column;
+    line-height: 2.5;
+    gap: 1.35rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.icon-circle {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: #F3EAE2;
+    color: #A67B5B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1.2rem;
+}
+
+.info-title {
+    color: #594638;
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0 0 0.2rem 0;
+}
+
+.info-text {
+    color: #6E6259;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* Social Icons */
+.social-links {
+    display: flex;
+    gap: 0.8rem;
+    padding-top: 0.5rem;
+}
+
+.social-circle {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color: #F3EAE2;
+    color: #8C6D58;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-circle:hover {
+    background-color: #B08968;
+    color: #FFFFFF;
+}
+
+/* Right Card: Form */
+.custom-label {
+    color: #5C4D44;
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 0.4rem;
+}
+
+.custom-input {
+    border: 1px solid #DFD5CD;
+    border-radius: 0.45rem;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.95rem;
+    color: #4A3B32;
+    background-color: #FFFFFF;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.custom-input:focus {
+    border-color: #B08968;
+    box-shadow: 0 0 0 0.2rem rgba(176, 137, 104, 0.15);
+    outline: none;
+}
+
+/* Custom JS Validation States */
+.custom-input.input-error {
+    border-color: #D9534F;
+}
+
+.custom-input.input-valid {
+    border-color: #5CB85C;
+}
+
+.error-msg {
+    display: block;
+    color: #D9534F;
+    font-size: 0.8rem;
+    margin-top: 0.3rem;
+    min-height: 1.1rem;
+}
+
+/* Submit Button */
+.btn-send {
+    background-color: #B08968;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 0.45rem;
+    padding: 0.75rem 1.85rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-send:hover {
+    background-color: #967254;
+}
+
+
+
+/* Success Message Banner (Matching Reference Image) */
+.success-banner {
+    display: none;
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 9999;
+    width: fit-content;
+    max-width: 90%;
+    background-color: #A67856;
+    color: #FFFFFF;
+    padding: 0.75rem 1.25rem;
+    border-radius: 0.5rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    box-shadow: 0 0.5rem 1.25rem rgba(74, 59, 50, 0.2);
+}
+
+
+
+/* Responsive Media Query */
+@media (max-width: 48em) {
+    .contact-card {
+        padding: 1.75rem 1.25rem;
+    }
+}
+
+
+
+.scroll-top-btn {
+  display: none;
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem; 
+  z-index: 9998;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background-color: #B08968;
+  color: #FFFFFF;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0.4rem 1rem rgba(74, 59, 50, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+  background-color: #967254;
+  transform: translateY(-0.2rem);
+}
+
+@media (max-width: 48em) {
+  .scroll-top-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+    bottom: 1.25rem;
+    left: 1.25rem;
+  }
+}

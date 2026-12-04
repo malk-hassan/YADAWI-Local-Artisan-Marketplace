@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>YADAWI | Local Artisan Marketplace</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/artisan-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- start fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/fav.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/contact.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- end fonts -->
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="home.html">
+                <i class="bi bi-flower2"></i>
+                YADAWI
+            </a>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="artisans.html">Artisans</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about_us.html">About
+                            Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+
+            <div class="nav-right">
+
+                <div class="nav-icons">
+
+                    <a href="loginForm.html" class="nav-icon" title="Login">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                    <a href="#" class="nav-icon">
+                        <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="fav.html" class="nav-icon">
+                        <i class="bi bi-heart"></i>
+                        <span class="icon-count">0</span>
+                    </a>
+
+                    <a href="cart.html" class="nav-icon">
+                        <i class="bi bi-bag"></i>
+                        <span class="icon-count">0</span>
+                    </a>
+
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+            </div>
+        </div>
+    </nav>
+    <!-- page-header -->
+    <!-- <section class="page-header">
+        <div class="container text-center">
+            <h1>Our Artisans</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="home.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Our Artisans</li>
+                </ol>
+            </nav>
+        </div>
+    </section> -->
+    <section class="contact-header">
+    <div class="container">
+      <h1 class="contact-title">Our Artisans</h1>
+      <nav class="contact-header-nav">
+        <a href="home.html">Home</a>
+        <span class="separator">/</span>
+        <span class="current">Our Artisans</span>
+      </nav>
+    </div>
+  </section>
+    <!-- intro  -->
+    <section class="intro">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="intro-content col-lg-6 col-md-12 col-sm-12">
+                    <span>THE PEOPLE BEHIND THE CRAFT</span>
+                    <h2>Meet the hands that make it all</h2>
+                    <p>Behind every piece on CraftLocal is a real person with a story, a studio and years of practice.
+                        Our artisans are potters, weavers, woodworkers, jewelers and painters who pour patience and
+                        heart into everything they make.</p>
+                    <p>Get to know them, read their stories and discover the craft behind the product.</p>
+                    <div class="d-flex gap-4 mt-4">
+                        <div>
+                            <div class="intro-serif" id="counter1">+0</div>
+                            <small>Artisans</small>
+                        </div>
+                        <div>
+                            <div class="intro-serif" id="counter2">0+</div>
+                            <small>Unique products</small>
+                        </div>
+                        <div>
+                            <div class="intro-serif" id="counter3">0</div>
+                            <small>Governorates</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="intro-image col-lg-6 col-md-12 col-sm-12">
+                    <img src="images/vase.jpeg">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Featured Artisans -->
+    <section class="featured-artisans">
+        <div class="container text-center">
+            <div class="row artisan-text-container">
+                <div class="artisan-text">Spotlight</div>
+                <div class="artisan-next-text">Featured Artisans</div>
+            </div>
+            <div class="row">
+                <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/layla.jpeg" class="card-img-top" alt="Layla">
+                        <div class="card-body">
+                            <h5 class="card-title">Layla Hassan</h5>
+                            <h6>Pottery & Ceramics</h6>
+                            <p class="card-text">Layla shapes every piece on the wheel in her sunlit Cairo studio,
+                                glazing with earthy tones inspired by the Nile.</p>
+                            <a href="artisan-profile.html?id=1" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/omar.jpeg" class="card-img-top" alt="Omar">
+                        <div class="card-body">
+                            <h5 class="card-title">Omar Farouk</h5>
+                            <h6>Wood Crafts</h6>
+                            <p class="card-text">A third-generation woodworker, Omar carves olive and walnut into
+                                kitchenware made to last for decades.</p>
+                            <a href="artisan-profile.html?id=2" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/nour.jpeg" class="card-img-top" alt="Nour">
+                        <div class="card-body">
+                            <h5 class="card-title">Nour El-Din</h5>
+                            <h6>Textiles</h6>
+                            <p class="card-text">Nour weaves soft linen and cotton on a traditional loom, using natural
+                                dyes and patient craftsmanship.</p>
+                            <a href="artisan-profile.html?id=3" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- All Artisans -->
+    <section class="all-artisan">
+        <div class="container text-center">
+            <div class="row artisan-text-container">
+                <div class="artisan-text">Community</div>
+                <div class="artisan-next-text">All Artisans</div>
+            </div>
+            <div class="row">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/layla.jpeg" class="card-img-top" alt="Layla">
+                        <div class="card-body">
+                            <h5 class="card-title">Layla Hassan</h5>
+                            <h6>Pottery & Ceramics</h6>
+                            <p class="card-text">Layla shapes every piece on the wheel in her sunlit Cairo studio,
+                                glazing with earthy tones inspired by the Nile.</p>
+                            <a href="artisan-profile.html?id=1" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/omar.jpeg" class="card-img-top" alt="Omar">
+                        <div class="card-body">
+                            <h5 class="card-title">Omar Farouk</h5>
+                            <h6>Wood Crafts</h6>
+                            <p class="card-text">A third-generation woodworker, Omar carves olive and walnut into
+                                kitchenware made to last for decades.</p>
+                            <a href="artisan-profile.html?id=2" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/mariam.jpg" class="card-img-top" alt="Mariam">
+                        <div class="card-body">
+                            <h5 class="card-title">Mariam Adel</h5>
+                            <h6>Handmade Jewelry</h6>
+                            <p class="card-text">Mariam hammers silver and strings natural stones into delicate everyday
+                                jewelry with a timeless feel.</p>
+                            <a href="artisan-profile.html?id=4" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/youssef.jpeg" class="card-img-top" alt="Youssef">
+                        <div class="card-body">
+                            <h5 class="card-title">Youssef Nabil</h5>
+                            <h6>Handmade Bags</h6>
+                            <p class="card-text">Youssef hand-stitches vegetable-tanned leather and woven straw into
+                                bags that age beautifully. </p>
+                            <a href="artisan-profile.html?id=5" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/nour.jpeg" class="card-img-top" alt="Nour">
+                        <div class="card-body">
+                            <h5 class="card-title">Nour El-Din</h5>
+                            <h6>Textiles</h6>
+                            <p class="card-text">Nour weaves soft linen and cotton on a traditional loom, using natural
+                                dyes and patient craftsmanship.</p>
+                            <a href="artisan-profile.html?id=3" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/salma.jpeg" class="card-img-top" alt="Salma">
+                        <div class="card-body">
+                            <h5 class="card-title">Salma Mostafa</h5>
+                            <h6>Art & Paintings</h6>
+                            <p class="card-text">Salma paints warm, abstract landscapes and botanical studies that bring
+                                calm into everyday spaces.</p>
+                            <a href="artisan-profile.html?id=6" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/karim.jpeg" class="card-img-top" alt="Karim">
+                        <div class="card-body">
+                            <h5 class="card-title">Karim Saeed</h5>
+                            <h6>Home Decor</h6>
+                            <p class="card-text">Karim crafts macramé, baskets and soy candles that make every home feel
+                                warm, calm and welcoming. </p>
+                            <a href="artisan-profile.html?id=7" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
+                    <div class="card artisan-card">
+                        <img src="images/hana.jpeg" class="card-img-top" alt="Hana">
+                        <div class="card-body">
+                            <h5 class="card-title">Hana Ibrahim</h5>
+                            <h6>Home Decor & Candles</h6>
+                            <p class="card-text">Hana hand-pours small-batch candles and arranges dried flowers using
+                                locally grown, natural materials.</p>
+                            <a href="artisan-profile.html?id=8" class="btn btn-primary">View Profile</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        </div>
+
+    </section>
+    <footer class="explore">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-lg-8 explore-content sec1">
+                            <a class="navbar-brand" href="home.html">
+                                <i class="bi bi-flower2"></i>
+                                YADAWI
+                            </a>
+                            <p>A marketplace that connects independen
+                                artisans with people who love
+                                unique,handmade pieces made with heart.</p>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Facebook"><i class="bi bi-facebook explore-link"></i></a>
+                            </div>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Instagram"><i class="bi bi-instagram explore-link"></i></a>
+                            </div>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest explore-link"></i></a>
+                            </div>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x explore-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 explore-content sec2">
+                            <h6>Explore</h6>
+                            <ul class="navbar-nav mx-auto">
+                                <li>
+                                    <a class="explore-link links" href="home.html">Home</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html">Shop</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="artisans.html">Artisans</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="about_us.html">About
+                                        Us</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="contact.html">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-6 explore-content sec3">
+                            <h6>Categories</h6>
+                            <ul class="navbar-nav mx-auto">
+                                <li>
+                                    <a class="explore-link links"
+                                        href="shop.html?category=Pottery%20%26%20Ceramics">Pottery &
+                                        Ceramics</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Handmade%20Jewelry">Handmade
+                                        Jewelry</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Home%20Decor">Home Decor</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Handmade%20Bags">
+                                        Handmade Bags
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Wood%20Crafts">Wood
+                                        Crafts</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=ART%20%26%20PAINTINGS">Art &
+                                        Paintings</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-6 explore-content sec4">
+                            <h6>Contact</h6>
+                            <ul class="navbar-nav mx-auto">
+                                <li>
+                                    <i class="bi bi-geo-alt explore-link"></i>
+                                    <span>12 Artisan Street, Cairo, Egypt</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-envelope explore-link"></i>
+                                    <span>hello@craftlocal.com</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-telephone explore-link"></i>
+                                    <span>+20 100 123 4567</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 YADAWI - Local
+                Artisan Marketplace. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- SCROLL UP BUTTON -->
+    <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"
+        integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq"
+        crossorigin="anonymous"></script>
+    <script src="js/artisan.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/fav.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/nav.js"></script>
+    
+
+
+</body>
+
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YADAWI | Local Artisan Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/loginForm.css">
+  <link rel="stylesheet" href="css/contact.css">
+  
+</head>
+
+<body>
+  
+  <!-- HEADER -->
+  <section class="contact-header">
+    <div class="container">
+      <h1 class="contact-title">Sign Up / Log In</h1>
+      <nav class="contact-header-nav">
+        <a href="home.html">Home</a>
+        <span class="separator">/</span>
+        <span class="current">Sign Up / Log In</span>
+      </nav>
+    </div>
+  </section>
+  <section class="info">
+    <!--SIGN UP-->
+    <main class="card" id="signupView">
+      <h1>Create an Account</h1>
+      <p class="sub">Fill in the details below to sign up.</p>
+
+      <form id="registerForm" novalidate>
+
+        <!-- Row 1: name + phone -->
+        <div class="row">
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName" autocomplete="name">
+            <small class="error" id="fullNameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+201001234567">
+            <small class="error" id="phoneError"></small>
+          </div>
+        </div>
+
+        <!-- Row 2: email alone -->
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <!-- Row 3: password + confirm -->
+        <div class="row">
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="pass-wrap">
+              <input type="password" id="password" name="password" autocomplete="new-password">
+              <button type="button" class="toggle" data-target="password">Show</button>
+            </div>
+            <div class="strength" id="strength" aria-hidden="true"><span></span></div>
+            <small class="hint" id="strengthText"></small>
+            <small class="error" id="passwordError"></small>
+          </div>
+
+          <div class="field">
+            <label for="confirmPassword">Confirm password</label>
+            <div class="pass-wrap">
+              <input type="password" id="confirmPassword" name="confirmPassword" autocomplete="new-password">
+              <button type="button" class="toggle" data-target="confirmPassword">Show</button>
+            </div>
+            <small class="error" id="confirmPasswordError"></small>
+          </div>
+        </div>
+
+        <div class="field check">
+          <label>
+            <input type="checkbox" id="terms" name="terms">
+            I agree to the terms and conditions
+          </label>
+          <small class="error" id="termsError"></small>
+        </div>
+
+        <button type="submit" class="submit">Create Account</button>
+        <p class="success" id="successMsg" role="status"></p>
+        <p class="alt">Already have an account? <a href="#" data-view="login">Log in</a></p>
+      </form>
+    </main>
+
+    <!--LOG IN -->
+    <main class="card narrow" id="loginView" hidden>
+      <h1>Welcome Back</h1>
+      <p class="sub">Log in to your account.</p>
+
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" name="email" autocomplete="email">
+          <small class="error" id="loginEmailError"></small>
+        </div>
+
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <div class="pass-wrap">
+            <input type="password" id="loginPassword" name="password" autocomplete="current-password">
+            <button type="button" class="toggle" data-target="loginPassword">Show</button>
+          </div>
+          <small class="error" id="loginPasswordError"></small>
+        </div>
+        <button type="submit" class="submit">Log In</button>
+        <p class="success" id="loginSuccessMsg" role="status"></p>
+        <p class="alt">Don't have an account? <a href="#" data-view="signup">Sign up</a></p>
+      </form>
+    </main>
+  </section>
+
+
+  <script src="js/loginForm.js"></script>
+  <script src="js/fav.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+
+</html>

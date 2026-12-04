@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YADAWI | Local Artisan Marketplace</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <link href="css/shop.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/fav.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/contact.css">
+  
+
+
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg custom-navbar">
+    <div class="container">
+
+      <a class="navbar-brand" href="home.html">
+        <i class="bi bi-flower2"></i>
+        YADAWI
+      </a>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+
+          <li class="nav-item">
+            <a class="nav-link " href="home.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="shop.html">Shop</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="artisans.html">Artisans</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about_us.html">About
+              Us</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+
+      <div class="nav-right">
+
+        <div class="nav-icons">
+
+          <a href="loginForm.html" class="nav-icon" title="Login">
+            <i class="bi bi-person"></i>
+          </a>
+
+          <a href="#" class="nav-icon">
+            <i class="bi bi-search"></i>
+          </a>
+
+          <a href="fav.html" class="nav-icon">
+            <i class="bi bi-heart"></i>
+            <span class="icon-count">0</span>
+          </a>
+
+          <a href="cart.html" class="nav-icon">
+            <i class="bi bi-bag"></i>
+            <span class="icon-count">0</span>
+          </a>
+
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+          <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <section class="contact-header">
+    <div class="container">
+      <h1 class="contact-title">Shop</h1>
+      <p class="contact-subtitle">Discover handmade pieces
+        from independent artisans</p>
+      <nav class="contact-header-nav">
+        <a href="home.html">Home</a>
+        <span class="separator">/</span>
+        <span class="current">Shop</span>
+      </nav>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="row g-4">
+
+        <!-- Filter Burger -->
+        <button class="filter-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#filterPanel">
+
+          <i class="bi bi-sliders"></i>
+          Filters
+
+        </button>
+
+        <!-- Filter -->
+        <div class="col-lg-3">
+
+          <div class="offcanvas-lg offcanvas-start filter-panel p-4 rounded-4" tabindex="-1" id="filterPanel">
+
+            <div class="offcanvas-header d-lg-none">
+              <h5 class="offcanvas-title">Filters</h5>
+
+              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#filterPanel" aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body d-block p-0">
+
+              <form>
+
+                <!-- Categories -->
+                <div class="filter-group mb-4">
+
+                  <h5 class="filter-title mb-2">Categories</h5>
+                  <hr>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input buutton" type="checkbox" id="Pottery & Ceramics">
+
+                    <label class="form-check-label" for="Pottery & Ceramics">
+                      Pottery & Ceramics
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input buutton" type="checkbox" id="Handmade Jewelry">
+
+                    <label class="form-check-label" for="Handmade Jewelry">
+                      Handmade Jewelry
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input buutton" type="checkbox" id="Home Decor">
+
+                    <label class="form-check-label" for="Home Decor">
+                      Home Decor
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input buutton" type="checkbox" id="Handmade Bags">
+
+                    <label class="form-check-label" for="Handmade Bags">
+                      Handmade Bags
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input buutton" type="checkbox" id="Wood Crafts">
+
+                    <label class="form-check-label" for="Wood Crafts">
+                      Wood Crafts
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input buutton" type="checkbox" id="ART & PAINTINGS">
+
+                    <label class="form-check-label" for="ART & PAINTINGS">
+                      Art & Paintings
+                    </label>
+                  </div>
+
+                </div>
+
+                <!-- Price -->
+                <div class="filter-group mb-4">
+
+                  <h5 class="filter-title mb-2">Price</h5>
+                  <hr>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="price" id="allPrices" checked>
+
+                    <label class="form-check-label" for="allPrices">
+                      All prices
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="price" id="under30">
+
+                    <label class="form-check-label" for="under30">
+                      Under $30
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="price" id="price30">
+
+                    <label class="form-check-label" for="price30">
+                      $30 - $60
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="price" id="price60">
+
+                    <label class="form-check-label" for="price60">
+                      $60 - $100
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="radio" name="price" id="over100">
+
+                    <label class="form-check-label" for="over100">
+                      Over $100
+                    </label>
+                  </div>
+
+                </div>
+
+                <!-- Clear Filters -->
+                <button type="reset" class="btn clear-filter w-100">
+                  Clear Filters
+                </button>
+
+              </form>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- start of cards -->
+        <div class="col-lg-9">
+          <div class="container-fluid">
+            <div class="row g-4">
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="1" data-category="Pottery & Ceramics">
+                  <div class="product-image">
+                    <img src="images/vase.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Pottery & Ceramics</p>
+                    <a href="product-details.html?id=1">Grey ceramic Vase Set</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=7">Karim Saeed</a></div>
+                    <p class="rating">★★★★★ (29)</p>
+                    <div class="product-bottom">
+                      <span class="price">$45.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="2" data-category="Pottery & Ceramics">
+                  <div class="product-image">
+                    <img src="images/plat.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Pottery & Ceramics</p>
+                    <a href="product-details.html?id=2">Blue ceramic Bowl & Plate Set</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=7">Karim Saeed</a></div>
+                    <p class="rating">★★★★★ (34)</p>
+                    <div class="product-bottom">
+                      <span class="price">$68.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="3" data-category="Pottery & Ceramics">
+                  <div class="product-image">
+                    <img src="images/cups.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Pottery & Ceramics</p>
+                    <a href="product-details.html?id=3">Glazed Coffee Mug Duo</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=1">Layla Hassan</a></div>
+                    <p class="rating">★★★★☆ (21)</p>
+                    <div class="product-bottom">
+                      <span class="price">$26.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="4" data-category="Pottery & Ceramics">
+                  <div class="product-image">
+                    <img src="images/balnsha.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Pottery & Ceramics</p>
+                    <a href="product-details.html?id=4">Rustic Clay & Wood Tableware</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=1">Layla Hassan</a></div>
+                    <p class="rating">★★★★★ (42)</p>
+                    <div class="product-bottom">
+                      <span class="price">$54.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="5" data-category="Pottery & Ceramics">
+                  <div class="product-image">
+                    <img src="images/salon1.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Pottery & Ceramics</p>
+                    <a href="product-details.html?id=5">Living Room Decor</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=1">Layla Hassan</a></div>
+                    <p class="rating">★★★★★ (19)</p>
+                    <div class="product-bottom">
+                      <span class="price">$38.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="6" data-category="Handmade Bags">
+                  <div class="product-image">
+                    <img src="images/bag.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Handmade Bags</p>
+                    <a href="product-details.html?id=6">Gray Buckle Bage</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=4">Mariam Adel</a></div>
+                    <p class="rating">★★★★☆ (16)</p>
+                    <div class="product-bottom">
+                      <span class="price">$75.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="7" data-category="Handmade Jewelry">
+                  <div class="product-image">
+                    <img src="images/loli-chain.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Handmade Jewelry</p>
+                    <a href="product-details.html?id=7">Classic White Necklace</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=4">Mariam Adel</a></div>
+                    <p class="rating">★★★★★ (27)</p>
+                    <div class="product-bottom">
+                      <span class="price">$95.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="8" data-category="Handmade Jewelry">
+                  <div class="product-image">
+                    <img src="images/bracelet.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Handmade Jewelry</p>
+                    <a href="product-details.html?id=8">Silver&Pearl|Bracelet</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=5">Youssef Nabil</a></div>
+                    <p class="rating">★★★★★ (31)</p>
+                    <div class="product-bottom">
+                      <span class="price">$44.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="9" data-category="Handmade Jewelry">
+                  <div class="product-image">
+                    <img src="images/chain.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Handmade Jewelry</p>
+                    <a href="product-details.html?id=9">Minimalist Gold Pendant Necklace</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=4">Mariam Adel</a></div>
+                    <p class="rating">★★★★☆ (14)</p>
+                    <div class="product-bottom">
+                      <span class="price">$200.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="10" data-category="Home Decor">
+                  <div class="product-image">
+                    <img src="images/galeries.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Home Decor</p>
+                    <a href="product-details.html?id=10">Frame Wall Art Gallery Sets</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=7">Kareem Saeed</a></div>
+                    <p class="rating">★★★★★ (23)</p>
+                    <div class="product-bottom">
+                      <span class="price">$26.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="11" data-category="Home Decor">
+                  <div class="product-image">
+                    <img src="images/salon2.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">HOME DECOR</p>
+                    <a href="product-details.html?id=11">Woven Wall Basket Decor</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=8">Hana Ibrahim</a></div>
+                    <p class="rating">★★★★★ (38)</p>
+                    <div class="product-bottom">
+                      <span class="price">$69.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="12" data-category="Home Decor">
+                  <div class="product-image">
+                    <img src="images/sofa.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Home DecorT</p>
+                    <a href="product-details.html?id=12">Modern cover sofa</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=8">Hana Ibrahim</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$58.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="13" data-category="Home Decor">
+                  <div class="product-image">
+                    <img src="images/plant.jpg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Home Decor</p>
+                    <a href="product-details.html?id=13">Pastel Blue Pot</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=5">Youssef Nabil</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$28.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="14" data-category="Handmade Bags">
+                  <div class="product-image">
+                    <img src="images/orange-bag.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Handmade Bags</p>
+                    <a href="product-details.html?id=14">Woven Straw & Leather Handbage</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=5">Youssef Nabil</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$58.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="15" data-category="Handmade Bags">
+                  <div class="product-image">
+                    <img src="images/black-bag.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Handmade Bags</p>
+                    <a href="product-details.html?id=15">Minimalist Black Backpack</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=3">Nour El-Din</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$48.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="16" data-category="Handmade Bags">
+                  <div class="product-image">
+                    <img src="images/red-bag.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Handmade Bags</p>
+                    <a href="product-details.html?id=16">Leather Shoulder Bag</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=2">Omar Farouk</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$68.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="17" data-category="Wood Crafts">
+                  <div class="product-image">
+                    <img src="images/chairs.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Wood Crafts</p>
+                    <a href="product-details.html?id=17">Modern Coverage Dining& Chairs</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=2">Omar Farouk</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$300.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="18" data-category="Wood Crafts">
+                  <div class="product-image">
+                    <img src="images/perfium.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">Wood Crafts</p>
+                    <a href="product-details.html?id=18"> Classical Perfume Bottle</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=2">Omar Farouk</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$78.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="19" data-category="ART & PAINTINGS">
+                  <div class="product-image">
+                    <img src="images/flowers.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">ART & PAINTINGS</p>
+                    <a href="product-details.html?id=19">Dark Floral Still Life Painting</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=6">salma Mostafa</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$70.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6 col-md-4 col-xl-3">
+                <div class="product-card cards" data-id="20" data-category="ART & PAINTINGS">
+                  <div class="product-image">
+                    <img src="images/painting.jpeg" alt="Product">
+                    <button class="wishlist-btn">
+                      <i class="bi bi-heart"></i>
+                    </button>
+                  </div>
+                  <div class="product-info">
+                    <p class="category">ART & PAINTINGS</p>
+                    <a href="product-details.html?id=20">Abstract Warm-Toned Canvas Art</a>
+                    <div class="artisan">by <a href="artisan-profile.html?id=6">salma Mostafa</a></div>
+                    <p class="rating">★★★★☆ (25)</p>
+                    <div class="product-bottom">
+                      <span class="price">$100.00</span>
+                      <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="explore">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="row">
+            <div class="col-lg-8 explore-content sec1">
+              <a class="navbar-brand" href="home.html">
+                <i class="bi bi-flower2"></i>
+                YADAWI
+              </a>
+              <p>A marketplace that connects independen
+                artisans with people who love
+                unique,handmade pieces made with heart.</p>
+              <div class="explore-icons">
+                <a href="#" aria-label="Facebook"><i class="bi bi-facebook explore-link"></i></a>
+              </div>
+              <div class="explore-icons">
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram explore-link"></i></a>
+              </div>
+              <div class="explore-icons">
+                <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest explore-link"></i></a>
+              </div>
+              <div class="explore-icons">
+                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x explore-link"></i></a>
+              </div>
+            </div>
+            <div class="col-lg-4 explore-content sec2">
+              <h6>Explore</h6>
+              <ul class="navbar-nav mx-auto">
+                <li>
+                  <a class="explore-link links" href="home.html">Home</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="shop.html">Shop</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="artisans.html">Artisans</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="about_us.html">About
+                    Us</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="contact.html">Contact</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="row">
+            <div class="col-6 explore-content sec3">
+              <h6>Categories</h6>
+              <ul class="navbar-nav mx-auto">
+                <li>
+                  <a class="explore-link links" href="shop.html?category=Pottery%20%26%20Ceramics">Pottery &
+                    Ceramics</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="shop.html?category=Handmade%20Jewelry">Handmade
+                    Jewelry</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="shop.html?category=Home%20Decor">Home Decor</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="shop.html?category=Handmade%20Bags">
+                    Handmade Bags
+                  </a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="shop.html?category=Wood%20Crafts">Wood Crafts</a>
+                </li>
+                <li>
+                  <a class="explore-link links" href="shop.html?category=ART%20%26%20PAINTINGS">Art & Paintings</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 explore-content sec4">
+              <h6>Contact</h6>
+              <ul class="navbar-nav mx-auto">
+                <li>
+                  <i class="bi bi-geo-alt explore-link"></i>
+                  <span>12 Artisan Street, Cairo, Egypt</span>
+                </li>
+                <li>
+                  <i class="bi bi-envelope explore-link"></i>
+                  <span>hello@craftlocal.com</span>
+                </li>
+                <li>
+                  <i class="bi bi-telephone explore-link"></i>
+                  <span>+20 100 123 4567</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 YADAWI - Local
+        Artisan Marketplace. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- SCROLL UP BUTTON  -->
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/fav.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/nav.js"></script>
+</body>
+
+</html>

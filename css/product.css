@@ -1,0 +1,373 @@
+:root {
+    --primary: #8B684F;
+    --caramel: #B58D6E;
+    --taupe: #C5A78C;
+    --beige: #E5D5C2;
+    --cream: #F7F2EA;
+    --sand: #EFE5D9;
+    --offwhite: #FCFAF6;
+    --white: #FFFFFF;
+    --text: #594638;
+    --radius: 12px;
+    --shadow: 0 4px 18px rgba(139, 104, 79, 0.10);
+    --shadow-lg: 0 10px 30px rgba(139, 104, 79, 0.16);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.breadcrumb-section {
+    background-color: #f1e6d7;
+    padding: 25px 0;
+}
+
+.breadcrumb-section nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.breadcrumb-section a {
+    text-decoration: none;
+    color: #b58b69;
+}
+
+.breadcrumb-section span {
+    color: #8f6b4e;
+}
+
+.product-section {
+    padding: 70px 0;
+}
+
+.product-gallery {
+    position: relative;
+    top: 20px;
+}
+
+.main-image {
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #e8e3dc;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.thumbnails img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.thumbnails img:hover {
+    transform: translateY(-3px);
+}
+
+.thumbnails img.active {
+    border-color: #b58b69;
+}
+
+.product-info {
+    padding: 10px 0;
+}
+
+.product-category {
+    color: #b58b69;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.product-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin: 15px 0;
+    color: #8d674c;
+}
+
+.product-rating {
+    color: #b58b69;
+    margin-bottom: 20px;
+}
+
+.product-rating span {
+    color: #777;
+    font-size: 14px;
+}
+
+.product-price {
+    color: #946d50;
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.product-description {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.stock-info {
+    margin-bottom: 25px;
+}
+
+.stock-info i {
+    color: #b58b69;
+}
+
+.quantity-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #c6a68b;
+    border-radius: 10px;
+    width: fit-content;
+    overflow: hidden;
+    height: 48px;
+}
+
+.quantity-box button {
+    width: 40px;
+    height: 100%;
+    border: none;
+    background-color: transparent;
+    color: #946d50;
+    cursor: pointer;
+}
+
+.quantity-box span {
+    min-width: 45px;
+    text-align: center;
+}
+
+.product-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0 30px;
+}
+
+.add-cart {
+    background-color: #b58b69;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 25px;
+    transition: 0.3s;
+}
+
+.add-cart:hover {
+    background-color: #946d50;
+}
+
+.favorite-btn {
+    background-color: transparent;
+    color: #946d50;
+    border: 1px solid #b58b69;
+    border-radius: 10px;
+    padding: 13px 25px;
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background-color: #b58b69;
+    color: white;
+}
+
+.artisan-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    margin: 25px 0;
+}
+
+.artisan-card img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.artisan-card p {
+    color: #b58b69;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.artisan-card h4 {
+    font-family: 'Playfair Display', serif;
+    color: #946d50;
+    margin-bottom: 5px;
+}
+
+.artisan-card span {
+    font-size: 13px;
+    color: #888;
+}
+
+.specifications {
+    margin-top: 25px;
+}
+
+.specifications h3 {
+    font-family: 'Playfair Display', serif;
+    color: #946d50;
+    margin-bottom: 15px;
+}
+
+.spec-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px;
+    border-bottom: 1px solid #e5d5c4;
+}
+
+.spec-row strong {
+    color: #946d50;
+}
+
+.spec-row span {
+    text-align: right;
+}
+
+.product-not-found {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.product-not-found h2 {
+    color: #946d50;
+    margin-bottom: 20px;
+}
+
+.product-not-found a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #b58b69;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+@media (max-width: 991px) {
+
+    .product-gallery {
+        position: static;
+    }
+
+    .main-image {
+        height: 450px;
+    }
+
+    .product-title {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .product-section {
+        padding: 35px 0;
+    }
+
+    .main-image {
+        height: 350px;
+    }
+
+    .thumbnails img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .product-title {
+        font-size: 28px;
+    }
+
+    .product-price {
+        font-size: 28px;
+    }
+
+    .artisan-card {
+        padding: 15px;
+    }
+
+    .artisan-card img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .spec-row {
+        font-size: 14px;
+    }
+}
+
+
+.scroll-top-btn {
+  display: none;
+  position: fixed;
+  bottom: 1.5rem;
+  left: 1.5rem; 
+  z-index: 9998;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background-color: #B08968;
+  color: #FFFFFF;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0.4rem 1rem rgba(74, 59, 50, 0.2);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.scroll-top-btn:hover {
+  background-color: #967254;
+  transform: translateY(-0.2rem);
+}
+
+@media (max-width: 48em) {
+  .scroll-top-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+    bottom: 1.25rem;
+    left: 1.25rem;
+  }
+}

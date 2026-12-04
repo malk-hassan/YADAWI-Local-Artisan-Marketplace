@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --primary: #8B684F;
+  --caramel: #B58D6E;
+  --taupe: #C5A78C;
+  --beige: #E5D5C2;
+  --cream: #F7F2EA;
+  --sand: #EFE5D9;
+  --offwhite: #FCFAF6;
+  --white: #FFFFFF;
+  --text: #594638;
+  --radius: 1rem;
+  --shadow: 0 .25rem 1.2rem rgba(139, 104, 79, 0.10);
+
+  --error: #a8473a;
+  --ok: #5d7a4f;
+}
+
+/* Needed so the hidden attribute always wins */
+[hidden] { display: none !important; }
+
+body {
+  /* display: grid; */
+  /* place-items: center; */
+  /* padding: 2rem 1rem; */
+  color: var(--text);
+  font-family: "Poppins", "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--cream);
+}
+/* start page header  */
+.info {
+  place-items: center;
+  margin-bottom: 2rem;
+  padding-top: 5rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 640px;
+  background: rgba(252, 250, 246, .85);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+}
+
+/* Narrower card for the login view */
+.card.narrow { max-width: 440px; }
+
+h1 {
+  margin: 0 0 .3rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.sub { margin: 0 0 1.5rem; color: var(--caramel); font-size: .95rem; }
+
+.field { margin-bottom: 1rem; }
+
+/* Two inputs side by side */
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 1.2rem;
+  align-items: start;
+}
+
+label {
+  display: block;
+  margin-bottom: .45rem;
+  font-size: .95rem;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"] {
+  width: 100%;
+  padding: .75rem .9rem;
+  font: inherit;
+  color: var(--text);
+  background: rgba(255, 255, 255, .55);
+  border: 1px solid var(--taupe);
+  border-radius: .5rem;
+  transition: border-color .15s, background .15s;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(181, 141, 110, .35);
+  outline-offset: 1px;
+  border-color: var(--caramel);
+}
+
+input:focus-visible { background: var(--white); }
+
+.field.invalid input[type="text"],
+.field.invalid input[type="email"],
+.field.invalid input[type="tel"],
+.field.invalid input[type="password"] { border-color: var(--error); }
+
+.field.valid input[type="text"],
+.field.valid input[type="email"],
+.field.valid input[type="tel"],
+.field.valid input[type="password"] { border-color: var(--ok); }
+
+.error { display: block; min-height: 1.2em; margin-top: .3rem; color: var(--error); font-size: .82rem; }
+.hint { display: block; margin-top: .25rem; color: var(--primary); font-size: .82rem; }
+
+/* Password field + show/hide button */
+.pass-wrap { position: relative; }
+.pass-wrap input { padding-inline-end: 4.5rem; }
+.toggle {
+  position: absolute;
+  inset-block: .35rem;
+  inset-inline-end: .35rem;
+  padding: 0 .8rem;
+  font: inherit;
+  font-size: .8rem;
+  color: var(--primary);
+  background: var(--sand);
+  border: 0;
+  border-radius: .4rem;
+  cursor: pointer;
+}
+
+.strength { height: 5px; margin-top: .6rem; background: var(--beige); border-radius: 3px; overflow: hidden; }
+.strength span { display: block; height: 100%; width: 0; transition: width .2s, background .2s; }
+
+/* Terms checkbox */
+.check label { display: flex; align-items: center; gap: .55rem; font-weight: 400; cursor: pointer; }
+.check input { width: 1.1rem; height: 1.1rem; accent-color: var(--primary); }
+
+/* Submit button */
+.submit {
+  width: 100%;
+  margin-top: .4rem;
+  padding: .85rem;
+  font: inherit;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--caramel);
+  border: 0;
+  border-radius: .6rem;
+  cursor: pointer;
+  transition: background .15s;
+}
+.submit:hover { background: var(--primary); }
+
+.success { min-height: 1.2em; margin: 1rem 0 0; text-align: center; color: var(--ok); font-weight: 500; }
+
+/* Link under the form */
+.alt { margin: 1.2rem 0 0; text-align: center; font-size: .9rem; }
+.alt a, .success a { color: var(--primary); font-weight: 500; }
+
+/* Mobile: stack the inputs */
+@media (max-width: 600px) {
+  .card { padding: 1.6rem 1.2rem; }
+  .row { grid-template-columns: 1fr; }
+}

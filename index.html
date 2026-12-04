@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YADAWI | Local Artisan Marketplace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/fav.css">
+
+    <link rel="stylesheet" href="css/nav.css">
+    
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="home.html">
+                <i class="bi bi-flower2"></i>
+                YADAWI
+            </a>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="artisans.html">Artisans</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about_us.html">About
+                            Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+
+            <div class="nav-right">
+
+                <div class="nav-icons">
+
+                    <a href="loginForm.html" class="nav-icon" title="Login">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                    <a href="#" class="nav-icon">
+                        <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="fav.html" class="nav-icon">
+                        <i class="bi bi-heart"></i>
+                        <span class="icon-count">0</span>
+                    </a>
+
+                    <a href="cart.html" class="nav-icon">
+                        <i class="bi bi-bag"></i>
+                        <span class="icon-count">0</span>
+                    </a>
+
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+            </div>
+        </div>
+    </nav>
+    <!-- wallpaper section -->
+    <div class="wall">
+        <!-- <div class="container"> -->
+        <div class="wall-shade"></div>
+        <div class="wall-container">
+            <div class="wall-disc">
+                MADE BY HAND, MADE WITH HEART
+            </div>
+            <div class="wall-title">
+                <span class="wall-title1">Discover the Beauty of </span><span class="wall-title2">Handmade.</span>
+            </div>
+            <div class="wall-p">
+                Explore unique handmade treasures, thoughtfully created by independent artisans who turn passion
+                into
+                beautiful pieces.
+            </div>
+            <div class="wall-btns">
+                <a href="shop.html" class="wall-btn wall-btn1">Explore Collection</a>
+                <a href="artisans.html" class="wall-btn wall-btn2">Meet Our Artisans</a>
+            </div>
+            <div class="wall-badge">
+                <span id="artisansCount">1</span>+ Independent Artisans
+            </div>
+        </div>
+        <!-- </div> -->
+    </div>
+
+
+
+
+    <!-- FEATURES STRIP -->
+    <section class="features-strip py-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6 col-lg-3">
+                    <div class="feature-item d-flex align-items-center gap-3">
+                        <div class="feature-icon">
+                            <i class="fa-regular fa-thumbs-up"></i>
+                        </div>
+                        <div>
+                            <h6 class="feature-title mb-1">100% Handmade</h6>
+                            <p class="feature-sub mb-0">Made one at a time</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="feature-item d-flex align-items-center gap-3">
+                        <div class="feature-icon">
+                            <i class="fa-regular fa-truck"></i>
+                        </div>
+                        <div>
+                            <h6 class="feature-title mb-1">Free Shipping</h6>
+                            <p class="feature-sub mb-0">On orders over $100</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="feature-item d-flex align-items-center gap-3">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h6 class="feature-title mb-1">Secure Payment</h6>
+                            <p class="feature-sub mb-0">Safe and protected</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="feature-item d-flex align-items-center gap-3">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-arrows-rotate"></i>
+                        </div>
+                        <div>
+                            <h6 class="feature-title mb-1">Easy Returns</h6>
+                            <p class="feature-sub mb-0">14-day return policy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- BEST SELLERS -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="best-sub-title">CUSTOMER FAVOURITES</span>
+                <h2 class="best-title">Best Sellers</h2>
+                <p class="best-desc">The pieces our customers keep comping back for.</p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <!-- 1 -->
+                <div class="col">
+                    <div class="craft-card" data-id="2">
+                        <div class="craft-img-wrap">
+                            <img src="images/plat.jpeg" alt="Pastel Blue Pot" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Pottery &amp; Ceramics</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=2" class="card-main-link">Blue Ceramic
+                                    Bowl & Plate
+                                    Set</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=5">Youssef Nabil</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(25)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$68.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="col">
+                    <div class="craft-card" data-id="14">
+                        <div class="craft-img-wrap">
+                            <img src="images/orange-bag.jpeg" alt="Woven Straw & Leather Handbage" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Handmade Bags</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=14" class="card-main-link">Woven Straw
+                                    &amp; Leather
+                                    Handbage</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=5">Youssef Nabil</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(25)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$58.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="col">
+                    <div class="craft-card" data-id="15">
+                        <div class="craft-img-wrap">
+                            <img src="images/black-bag.jpeg" alt="Minimalist Black Backpack" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Handmade Bags</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=15" class="card-main-link">Minimalist
+                                    Black
+                                    Backpack</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=3">Nour El-Din</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(25)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$48.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="col">
+                    <div class="craft-card" data-id="16">
+                        <div class="craft-img-wrap">
+                            <img src="images/red-bag.jpeg" alt="Leather Shoulder Bag" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Handmade Bags</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=16" class="card-main-link">Leather
+                                    Shoulder Bag</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=2">Omar Farouk</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(25)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$68.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="col">
+                    <div class="craft-card" data-id="17">
+                        <div class="craft-img-wrap">
+                            <img src="images/chairs.jpeg" alt="Modern Coverage Dining& Chairs" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Wood Crafts</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=17" class="card-main-link">Modern
+                                    Coverage
+                                    Dining&amp; Chairs</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=2">Omar Farouk</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(25)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$300.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 6 -->
+                <div class="col">
+                    <div class="craft-card" data-id="18">
+                        <div class="craft-img-wrap">
+                            <img src="images/perfium.jpeg" alt="Classical Perfume Bottle" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Wood Crafts</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=18" class="card-main-link">Classical
+                                    Perfume
+                                    Bottle</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=2">Omar Farouk</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(25)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$78.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 7 -->
+                <div class="col">
+                    <div class="craft-card" data-id="12">
+                        <div class="craft-img-wrap">
+                            <img src="images/sofa.jpeg" alt="Modern Cover Sofa" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Home Decor</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=12" class="card-main-link">Modern Cover
+                                    Sofa</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=8">Hana Ibrahim</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(25)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$58.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 8 -->
+                <div class="col">
+                    <div class="craft-card" data-id="20">
+                        <div class="craft-img-wrap">
+                            <img src="images/painting.jpeg" alt="Frame Wall Art Gallery
+                                            Sets" />
+                            <button class="wishlist-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="craft-body">
+                            <span class="craft-cat">Home Decor</span>
+                            <h3 class="craft-title">
+                                <a href="product-details.html?id=20" class="card-main-link">Frame Wall
+                                    Art Gallery
+                                    Sets</a>
+                            </h3>
+                            <p class="craft-author">by <a href="artisan-profile.html?id=7">Kareem Saeed</a></p>
+                            <div class="craft-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                                <span>(23)</span>
+                            </div>
+                            <div class="product-bottom">
+                                <span class="price">$100.00</span>
+                                <button class="btn add-btn"><i class="bi bi-bag-plus mar"></i><br> Add</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- OFFER -->
+    <section class="offer">
+        <div class="container">
+            <div class="mx-auto offer-card">
+                <div class="row g-0 align-items-stretch">
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="offer-img h-100">
+                            <img src="images/balnsha.jpeg" alt="Handmade ceramic bowls and wooden boards">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <div class="offer-content w-100">
+                            <span class="offer-subtitle">WELCOME OFFER</span>
+                            <h2 class="offer-title">10% off your first order</h2>
+                            <p class="offer-desc">Join our community and be the first to
+                                discover new artisans and
+                                limited handmade collections.</p>
+                            <a href="#subscribe" class="offer-btn">Get 10% Off</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMICE -->
+    <section class="promise">
+        <div class="container">
+            <div class="text-center promise-header">
+                <span class="promise-subtitle">OUR PROMISE</span>
+                <h2 class="promise-title">Why Choose YADAWI</h2>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <div class="col-12 col-md-6 col-lg-3 d-flex">
+                    <div class="promise-card w-100 text-center">
+                        <div class="promise-icon mx-auto" aria-hidden="true">
+                            <i class="fa-regular fa-hand-point-up"></i>
+                        </div>
+                        <h3 class="promise-card-title">100% Handmade</h3>
+                        <p class="promise-card-desc">
+                            Every item is made by hand, one at a time, by real people.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 d-flex">
+                    <div class="promise-card w-100 text-center">
+                        <div class="promise-icon mx-auto" aria-hidden="true">
+                            <i class="fa-solid fa-user-group"></i>
+                        </div>
+                        <h3 class="promise-card-title">Support Local</h3>
+                        <p class="promise-card-desc">
+                            Your purchase goes directly to independent local artisans.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 d-flex">
+                    <div class="promise-card w-100 text-center">
+                        <div class="promise-icon mx-auto" aria-hidden="true">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="promise-card-title">Natural Materials</h3>
+                        <p class="promise-card-desc">
+                            Sustainable, responsibly sourced materials in every product.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3 d-flex">
+                    <div class="promise-card w-100 text-center">
+                        <div class="promise-icon mx-auto" aria-hidden="true">
+                            <i class="fa-regular fa-truck"></i>
+                        </div>
+                        <h3 class="promise-card-title">Careful Delivery</h3>
+                        <p class="promise-card-desc">
+                            Safe packaging and free shipping on orders over $100.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="feedback">
+        <div class="container">
+            <div class="text-center feedback-header">
+                <span class="feedback-subtitle">Kind words</span>
+                <h2 class="feedback-title">What Our Customers Say</h2>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Review 1 -->
+                <div class="col-12 col-md-4 d-flex">
+                    <div class="feedback-card w-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="feedback-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="feedback-quote">
+                                "The bowls are even more beautiful in person. You can feel
+                                the care that went into each
+                                one. I will definitely order again."
+                            </p>
+                        </div>
+
+                        <div class="feedback-author d-flex align-items-center">
+                            <img src="images/layla.jpeg" alt="Sara Ahmed" class="feedback-avatar">
+                            <div>
+                                <h3 class="feedback-name">Sara Ahmed</h3>
+                                <span class="feedback-location">Cairo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="col-12 col-md-4 d-flex">
+                    <div class="feedback-card w-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="feedback-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="feedback-quote">
+                                "I love that I can learn about the artisan behind my leather
+                                bag. It feels personal, and
+                                the quality is outstanding."
+                            </p>
+                        </div>
+
+                        <div class="feedback-author d-flex align-items-center">
+                            <img src="images/youssef.jpeg" alt="Mahmoud Ali" class="feedback-avatar">
+                            <div>
+                                <h3 class="feedback-name">Mahmoud Ali</h3>
+                                <span class="feedback-location">Alexandria</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="col-12 col-md-4 d-flex">
+                    <div class="feedback-card w-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="feedback-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="feedback-quote">
+                                "Perfect gifts for my family. Everything arrived beautifully
+                                packed, and the linen throw
+                                is so soft and cosy."
+                            </p>
+                        </div>
+
+                        <div class="feedback-author d-flex align-items-center">
+                            <img src="images/mariam.jpg" alt="Dina Samir" class="feedback-avatar">
+                            <div>
+                                <h3 class="feedback-name">Dina Samir</h3>
+                                <span class="feedback-location">Giza</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="text-center gallery-header">
+                <span class="eyebrow">@YADAWI</span>
+                <h2 class="gallery-title">Follow Our Craft</h2>
+                <p class="gallery-desc">
+                    A peek into the studios and the pieces being made right now.
+                </p>
+            </div>
+
+            <div class="row g-3">
+                <!-- Item 1 -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="shop.html" class="gallery-item" aria-label="View ceramic vases in shop">
+                        <img src="images/vase.jpeg" alt="Ceramic vases" class="img-fluid">
+                        <span class="gallery-overlay" aria-hidden="true">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="shop.html" class="gallery-item" aria-label="View handmade leather bag in shop">
+                        <img src="images/bag.jpeg" alt="Handmade leather bag" class="img-fluid">
+                        <span class="gallery-overlay" aria-hidden="true">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="shop.html" class="gallery-item" aria-label="View art studio wall pieces in shop">
+                        <img src="images/galeries.jpeg" alt="Art studio wall" class="img-fluid">
+                        <span class="gallery-overlay" aria-hidden="true">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="shop.html" class="gallery-item" aria-label="View handcrafted dining pieces in shop">
+                        <img src="images/chairs.jpeg" alt="Handcrafted dining space" class="img-fluid">
+                        <span class="gallery-overlay" aria-hidden="true">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="shop.html" class="gallery-item" aria-label="View natural fabric items in shop">
+                        <img src="images/cloth.jpeg" alt="Natural fabric texture" class="img-fluid">
+                        <span class="gallery-overlay" aria-hidden="true">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="col-6 col-md-4 col-lg-2">
+                    <a href="shop.html" class="gallery-item" aria-label="View artisan painting items in shop">
+                        <img src="images/painting.jpeg" alt="Paintbrushes and colors" class="img-fluid">
+                        <span class="gallery-overlay" aria-hidden="true">
+                            <i class="fa-brands fa-instagram"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SUBSCRIBE -->
+    <section class="subs-section" id="subscribe">
+        <div class="container">
+            <div class="text-center subs-header">
+                <span class="subs-eyebrow">JOIN OUR COMMUNITY</span>
+                <h2 class="subs-title">Get Handmade Inspiration</h2>
+                <p class="subs-desc">
+                    Subscribe for new arrivals, artisan stories and 10% off your first
+                    order.
+                </p>
+            </div>
+
+            <form id="subsForm" class="subs-form mx-auto" novalidate>
+                <div class="row g-2 g-sm-3 justify-content-center align-items-start">
+                    <div class="col-12 col-sm-auto flex-sm-grow-1">
+                        <label for="subsEmail" class="visually-hidden">Your email
+                            address</label>
+                        <input type="email" id="subsEmail" class="form-control subs-input"
+                            placeholder="Your email address">
+                        <small id="subsError" class="subs-error"></small>
+                    </div>
+
+                    <div class="col-12 col-sm-auto text-center">
+                        <button type="submit" class="subs-btn">
+                            Subscribe
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Subscribe Notification -->
+    <div id="subsToast" class="subs-toast" role="status" aria-live="polite">
+        Thanks for subscribing!
+    </div>
+
+    <footer class="explore">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-lg-8 explore-content sec1">
+                            <a class="navbar-brand" href="home.html">
+                                <i class="bi bi-flower2"></i>
+                                YADAWI
+                            </a>
+                            <p>A marketplace that connects independen
+                                artisans with people who love
+                                unique,handmade pieces made with heart.</p>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Facebook"><i class="bi bi-facebook explore-link"></i></a>
+                            </div>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Instagram"><i class="bi bi-instagram explore-link"></i></a>
+                            </div>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest explore-link"></i></a>
+                            </div>
+                            <div class="explore-icons">
+                                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x explore-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 explore-content sec2">
+                            <h6>Explore</h6>
+                            <ul class="navbar-nav mx-auto">
+                                <li>
+                                    <a class="explore-link links" href="home.html">Home</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html">Shop</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="artisans.html">Artisans</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="about_us.html">About
+                                        Us</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="contact.html">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row">
+                        <div class="col-6 explore-content sec3">
+                            <h6>Categories</h6>
+                            <ul class="navbar-nav mx-auto">
+                                <li>
+                                    <a class="explore-link links"
+                                        href="shop.html?category=Pottery%20%26%20Ceramics">Pottery &
+                                        Ceramics</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Handmade%20Jewelry">Handmade
+                                        Jewelry</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Home%20Decor">Home Decor</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Handmade%20Bags">
+                                        Handmade Bags
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=Wood%20Crafts">Wood
+                                        Crafts</a>
+                                </li>
+                                <li>
+                                    <a class="explore-link links" href="shop.html?category=ART%20%26%20PAINTINGS">Art &
+                                        Paintings</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-6 explore-content sec4">
+                            <h6>Contact</h6>
+                            <ul class="navbar-nav mx-auto">
+                                <li>
+                                    <i class="bi bi-geo-alt explore-link"></i>
+                                    <span>12 Artisan Street, Cairo, Egypt</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-envelope explore-link"></i>
+                                    <span>hello@craftlocal.com</span>
+                                </li>
+                                <li>
+                                    <i class="bi bi-telephone explore-link"></i>
+                                    <span>+20 100 123 4567</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 YADAWI - Local
+                Artisan Marketplace. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- SCROLL UP BUTTON -->
+    <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <!-- <script src="shop.js"></script> -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/fav.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/nav.js"></script>
+    
+
+
+</body>
+
+</html>
