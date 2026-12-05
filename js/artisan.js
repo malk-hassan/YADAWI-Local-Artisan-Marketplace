@@ -1,3 +1,68 @@
+// 200
+let counter1 = document.getElementById("counter1");
+let k1 = 0;
+let y1 = setInterval(printtest1, 100);
+function printtest1() {
+    k1 += 2;                                  
+    counter1.innerHTML = k1 + "+";
+    if (k1 >= 200) {
+        clearInterval(y1);
+        setTimeout(() => {                     
+            k1 = 0;
+            y1 = setInterval(printtest1, 100);
+        }, 1500);
+    }
+}
+// 1500
+let counter2 = document.getElementById("counter2");
+let k2 = 0;
+let y2 = setInterval(printtest2, 100);
+function printtest2(){
+    k2 += 15;                                 // 1500 ÷ 100 خطوة = 15
+    counter2.innerHTML = k2.toLocaleString() + "+";
+    if (k2 >= 1500) {
+        clearInterval(y2);
+        setTimeout(() => {
+            k2 = 0;
+            y2 = setInterval(printtest2, 100);
+        }, 1500);
+    }
+}
+// 12
+let counter3 = document.getElementById("counter3");
+let k3 = 0;
+let y3 = setInterval(printtest3, 800);     
+function printtest3(){
+    k3++;                                     
+    counter3.innerHTML = k3;
+    if (k3 >= 12) {
+        clearInterval(y3);
+        setTimeout(() => {
+            k3 = 0;
+            y3 = setInterval(printtest3, 800);
+        }, 1500);
+    }
+}
+
+
+const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+if (scrollTopBtn) {
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 250) {
+            scrollTopBtn.style.display = "flex";
+        } else {
+            scrollTopBtn.style.display = "none";
+        }
+    });
+
+    scrollTopBtn.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+}
 // =====================================================
 //  If the person is already logged in, skip to home
 // =====================================================
