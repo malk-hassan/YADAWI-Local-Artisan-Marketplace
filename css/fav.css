@@ -277,28 +277,205 @@
     color: #a71d2a;
 }
 
-/* RESPONSIVE */
 
-@media (max-width: 768px) {
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
 
-    #favourites-container {
-        padding: 20px;
+/* Tablets and Small Laptops */
+@media (max-width: 991.98px) {
+
+    /* Page Header */
+    .page-header {
+        padding: 55px 20px 35px;
     }
 
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    /* Favourites Section */
+    .fav-section {
+        padding: 50px 30px;
+    }
+
+    /* Products Grid */
     .fav-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .fav-card {
-        max-width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
     }
 
     .fav-img {
-        height: 300px;
+        height: 280px;
+    }
+
+    /* Footer */
+    .explore-content {
+        margin-bottom: 25px;
+    }
+}
+
+
+/* Mobile and Small Tablets */
+@media (max-width: 767.98px) {
+
+    /* Page Header */
+    .page-header {
+        padding: 40px 15px 30px;
     }
 
     .page-header h1 {
         font-size: 2rem;
+    }
+
+    .page-header p {
+        font-size: 0.9rem;
+    }
+
+    /* Favourites Section */
+    .fav-section {
+        padding: 35px 20px;
+    }
+
+    /* Toolbar */
+    .fav-toolbar {
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 0.9rem;
+    }
+
+    .fav-clear {
+        padding: 7px 14px;
+        font-size: 0.85rem;
+    }
+
+    /* Products */
+    .fav-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        padding: 20px 0;
+    }
+
+    .fav-img {
+        height: 220px;
+    }
+
+    .fav-info {
+        padding: 15px;
+    }
+
+    .fav-info h3 {
+        font-size: 17px;
+    }
+
+    .fav-price {
+        font-size: 18px;
+    }
+
+    .fav-add {
+        padding: 10px 14px;
+        font-size: 0.85rem;
+    }
+
+    .fav-delete {
+        font-size: 0.85rem;
+    }
+
+}
+
+
+/* Small Mobile */
+@media (max-width: 575.98px) {
+
+    /* Page Header */
+    .page-header {
+        padding: 35px 12px 25px;
+    }
+
+    .page-header h1 {
+        font-size: 1.7rem;
+    }
+
+    .page-header p {
+        font-size: 0.82rem;
+    }
+
+    .breadcrumb {
+        font-size: 0.8rem;
+    }
+
+    /* Favourites Section */
+    .fav-section {
+        padding: 30px 15px;
+    }
+
+    /* Toolbar */
+    .fav-toolbar {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    /* Products Grid */
+    .fav-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 15px 0;
+    }
+
+    .fav-card {
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .fav-img {
+        height: 280px;
+    }
+
+    .fav-info {
+        padding: 18px;
+    }
+
+    .fav-info h3 {
+        font-size: 19px;
+    }
+
+    .fav-price {
+        font-size: 19px;
+    }
+
+    .fav-add {
+        padding: 11px 18px;
+    }
+
+    /* Empty Favourites */
+    .fav-empty {
+        padding: 30px 10px;
+    }
+
+    .fav-empty h2 {
+        font-size: 1.6rem;
+    }
+
+    .fav-empty p {
+        font-size: 0.85rem;
+        line-height: 1.7;
+    }
+
+    .btn-primary {
+        padding: 13px 25px;
+        font-size: 0.9rem;
+    }
+
+    /* Footer */
+    .explore-content {
+        margin-bottom: 20px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        font-size: 0.75rem;
+        line-height: 1.7;
     }
 
 }
