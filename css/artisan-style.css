@@ -240,3 +240,231 @@
         left: 1.25rem;
     }
 }
+
+
+/* ============================= */
+/*       RESPONSIVE DESIGN       */
+/* ============================= */
+
+/* Large Tablets & Small Laptops */
+@media (max-width: 991px) {
+
+    .intro {
+        padding: 3.5rem 0;
+    }
+
+    .intro-content {
+        text-align: center;
+    }
+
+    .intro-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .intro-content .d-flex {
+        justify-content: center;
+    }
+
+    .intro-image img {
+        height: 350px;
+    }
+
+    .featured-artisans,
+    .all-artisan {
+        padding: 50px 0;
+    }
+
+    .artisan-card {
+        height: auto;
+        margin-bottom: 25px;
+    }
+
+    .artisan-next-text {
+        font-size: 2rem;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 767px) {
+
+    .intro {
+        padding: 3rem 0;
+    }
+
+    .intro-content span {
+        font-size: .75rem;
+        letter-spacing: 2px;
+    }
+
+    .intro-content h2 {
+        font-size: 1.65rem;
+    }
+
+    .intro-content p {
+        font-size: .9rem;
+    }
+
+    .intro-image img {
+        min-height: 280px;
+        height: 280px;
+    }
+
+    .intro-serif {
+        font-size: 1.7rem;
+    }
+
+    .artisan-text {
+        font-size: .7rem;
+    }
+
+    .artisan-next-text {
+        font-size: 1.8rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .artisan-card {
+        padding: 25px 18px;
+        height: auto;
+        margin-bottom: 25px;
+    }
+
+    .artisan-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .card-body {
+        padding-bottom: 1.5rem;
+    }
+
+    .all-artisan {
+        padding: 55px 0;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 575px) {
+
+    .intro {
+        padding: 2.5rem 0;
+    }
+
+    .intro-content {
+        text-align: center;
+    }
+
+    .intro-content span {
+        font-size: .7rem;
+        letter-spacing: 1.5px;
+    }
+
+    .intro-content h2 {
+        font-size: 1.5rem;
+    }
+
+    .intro-content p {
+        font-size: .85rem;
+        line-height: 1.8;
+    }
+
+    .intro-content .d-flex {
+        gap: 1.5rem !important;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .intro-serif {
+        font-size: 1.5rem;
+    }
+
+    .intro-content small {
+        font-size: .75rem;
+    }
+
+    .intro-image img {
+        min-height: 230px;
+        height: 230px;
+    }
+
+    .artisan-text-container {
+        margin-bottom: 10px;
+    }
+
+    .artisan-next-text {
+        font-size: 1.6rem;
+    }
+
+    .featured-artisans {
+        padding: 35px 0;
+    }
+
+    .all-artisan {
+        padding: 40px 0;
+    }
+
+    .artisan-card {
+        width: 100%;
+        height: auto;
+        padding: 22px 15px;
+        margin-bottom: 20px;
+    }
+
+    .artisan-card img {
+        width: 95px;
+        height: 95px;
+    }
+
+    .artisan-card h5 {
+        font-size: 1.05rem;
+    }
+
+    .artisan-card h6 {
+        font-size: .8rem;
+    }
+
+    .artisan-card p {
+        font-size: .85rem;
+    }
+
+    .artisan-card a {
+        font-size: .85rem;
+    }
+
+    .scroll-top-btn {
+        width: 2.5rem;
+        height: 2.5rem;
+        bottom: 1rem;
+        left: 1rem;
+    }
+}
+
+
+/* Very Small Phones */
+@media (max-width: 375px) {
+
+    .intro-content h2 {
+        font-size: 1.35rem;
+    }
+
+    .intro-content p {
+        font-size: .8rem;
+    }
+
+    .intro-content .d-flex {
+        gap: 1rem !important;
+    }
+
+    .intro-serif {
+        font-size: 1.3rem;
+    }
+
+    .artisan-next-text {
+        font-size: 1.4rem;
+    }
+
+    .artisan-card {
+        padding: 18px 12px;
+    }
+}
